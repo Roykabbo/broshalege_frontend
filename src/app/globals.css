@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --copper: #cc7722;
+  --copper-light: #e8961f;
+  --copper-dark: #a85e1a;
+}
